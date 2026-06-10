@@ -1,0 +1,8 @@
+.env.local 
+.env 
+node_modules/ 
+.env.vercel 
+.next/ 
+node_modules/ 
+ngrok.exe 
+android/ 
